@@ -16,12 +16,12 @@ This project is an expense management system that consists of a Streamlit fronte
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/expense-management-system.git
-   cd expense-management-system
+   git clone https://github.com/vaibhavavhad264/Expense-Tracking-System.git
+   cd Expense-Tracking-System
    ```
 1. **Install dependencies:**:   
    ```commandline
-    pip install -r requirements.txt
+    pip install -r requirement.txt
    ```
 1. **Run the FastAPI server:**:   
    ```commandline
