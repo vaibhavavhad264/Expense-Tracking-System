@@ -60,6 +60,6 @@ def get_analytics():
     return monthly_summary
 
 
-print(undefined_variable)
+
 
 
